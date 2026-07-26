@@ -27,7 +27,7 @@ A content-based movie recommendation system built using Machine Learning that su
 
 ## Screenshot
 
-(Add project screenshot here)
+![Movie Recommendation System] (Screenshot 2026-07-26 163619.png)
 
 ## Installation
 
